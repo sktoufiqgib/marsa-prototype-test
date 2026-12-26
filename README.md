@@ -1,11 +1,14 @@
 # Marsa prototype (test)
 
-A clickable test version of a workplace wellbeing app, for Android 8 or newer.
+Test version of a workplace wellbeing app, for Android 8 or newer. There are two apps:
 
-[Download the app](https://github.com/sktoufiqgib/marsa-prototype-test/releases/latest/download/Marsa-prototype.apk)
+- **Crew phone:** [Download Marsa](https://github.com/sktoufiqgib/marsa-prototype-test/releases/latest/download/Marsa-prototype.apk)
+- **Family phone:** [Download Marsa Family](https://github.com/sktoufiqgib/marsa-prototype-test/releases/latest/download/Marsa-Family.apk)
 
-- All people, companies and safety texts are made up.
-- It has no internet access. It sends no real messages, calls or alerts. **Do not use it in an emergency.**
-- Everything resets when the app is closed.
+Please know:
+
+- All people, companies and safety texts in the app are made up.
+- "Send a message home" and "close by" send real test messages, through Bluetooth and a small test server. Do not send anything private.
+- Urgent help does not call or alert anyone. **Do not use it in an emergency.**
 
 To install: open the downloaded file and allow the install when Android asks.
